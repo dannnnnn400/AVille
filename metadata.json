@@ -1,0 +1,8 @@
+{
+  "name": "Alba Ville",
+  "description": "Juego táctil de construcción de ciudades estilo clásico con recursos, misiones diarias, eventos especiales, redes de energía, agua, trenes elevados, desastres y modo creativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
